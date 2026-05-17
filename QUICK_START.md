@@ -277,3 +277,6 @@ python main.py
 
 Для более подробной информации см. файл README_SIMPLE.md
 
+
+
+

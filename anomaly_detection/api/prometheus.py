@@ -81,3 +81,6 @@ def setup_prometheus_endpoint(app, system: AnomalyDetectionSystem):
         """Prometheus metrics endpoint"""
         return exporter.get_metrics()
 
+
+
+

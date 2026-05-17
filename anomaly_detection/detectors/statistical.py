@@ -248,3 +248,6 @@ class StatisticalDetector(AnomalyDetector):
         """Reset detector state"""
         self._metric_history.clear()
 
+
+
+

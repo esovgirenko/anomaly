@@ -517,3 +517,6 @@ python main.py --config /полный/путь/к/config.yaml
 - `QUICK_START.md` - быстрый старт
 - `README_SIMPLE.md` - подробная документация простым языком
 
+
+
+

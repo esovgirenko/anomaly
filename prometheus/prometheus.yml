@@ -8,3 +8,6 @@ scrape_configs:
       - targets: ['anomaly-detection:8000']
     metrics_path: '/metrics'
 
+
+
+

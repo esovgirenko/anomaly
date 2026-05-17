@@ -209,3 +209,6 @@ class RuleBasedDetector(AnomalyDetector):
         for rule in self.rules:
             rule._occurrences.clear()
 
+
+
+

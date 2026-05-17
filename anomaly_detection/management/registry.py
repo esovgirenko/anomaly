@@ -270,3 +270,6 @@ class AnomalyRegistry:
         removed = old_count - len(self._anomalies)
         return removed
 
+
+
+
